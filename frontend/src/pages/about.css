@@ -1,0 +1,94 @@
+.about-page {
+  padding: 20px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.about-header h1 {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  margin-bottom: 24px;
+}
+
+.about-hero {
+  text-align: center;
+  padding: 32px 20px;
+  margin-bottom: 28px;
+  background: var(--accent-light);
+  border-radius: 20px;
+}
+
+.about-logo {
+  font-size: 48px;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.about-hero h2 {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--accent);
+  letter-spacing: -0.01em;
+}
+
+.about-story, .about-contact, .about-map {
+  margin-bottom: 28px;
+}
+
+.about-story h3, .about-contact h3, .about-map h3 {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.about-story p {
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--text-secondary);
+  margin-bottom: 12px;
+}
+
+.contact-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.contact-item span {
+  font-size: 24px;
+}
+
+.contact-item strong {
+  display: block;
+  font-size: 13px;
+  margin-bottom: 2px;
+}
+
+.contact-item p {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.map-container {
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+
+.map-address {
+  text-align: center;
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-top: 10px;
+}
